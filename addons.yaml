@@ -11,6 +11,10 @@ account-financial-reporting:
 account-financial-tools:
   - account_asset_force_account
   - account_asset_management
+  - account_nondeductible_asset
+  - account_nondeductible_base
+  - account_nondeductible_invoice
+  - account_nondeductible_stock
 account-reconcile:
   - account_statement_base
 bank-statement-import:
