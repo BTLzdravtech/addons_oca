@@ -30,6 +30,16 @@
         - oca 19.0
     target: nexterp 19.0
 
+./account-financial-tools:
+    remotes:
+        oca: git@github.com:OCA/account-financial-tools.git
+        nexterp: git@github.com:NextERP-Romania/account-financial-tools.git
+    merges:
+        - oca 19.0
+        # account_nondeductible_* family
+        - oca refs/pull/2477/head
+    target: nexterp 19.0
+
 ./account-reconcile:
     remotes:
         oca: git@github.com:OCA/account-reconcile.git
@@ -74,6 +84,14 @@
     remotes:
         oca: git@github.com:OCA/delivery-carrier.git
         nexterp: git@github.com:NextERP-Romania/delivery-carrier.git
+    merges:
+        - oca 19.0
+    target: nexterp 19.0
+
+./e-commerce:
+    remotes:
+        oca: git@github.com:OCA/e-commerce.git
+        nexterp: git@github.com:NextERP-Romania/e-commerce.git
     merges:
         - oca 19.0
     target: nexterp 19.0

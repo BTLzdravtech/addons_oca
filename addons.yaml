@@ -8,6 +8,13 @@ account-invoice-reporting:
 account-financial-reporting:
   - account_financial_report
   - partner_statement
+account-financial-tools:
+  - account_asset_force_account
+  - account_asset_management
+  - account_nondeductible_asset
+  - account_nondeductible_base
+  - account_nondeductible_invoice
+  - account_nondeductible_stock
 account-reconcile:
   - account_statement_base
 bank-statement-import:
@@ -25,6 +32,9 @@ currency:
   - currency_rate_update
 delivery-carrier:
   - delivery_state
+e-commerce:
+  - website_snippet_product_category
+  - website_sale_product_attribute_value_filter_existing
 hr:
   - hr_employee_firstname
 mail:
