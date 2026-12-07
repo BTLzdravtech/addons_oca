@@ -36,7 +36,7 @@
         nexterp: git@github.com:NextERP-Romania/account-financial-tools.git
     merges:
         - oca 19.0
-        # account_nondeductible_* family
+        # account_nondeductible_asset (base, invoice and stock come from odoo-community)
         - oca refs/pull/2477/head
     target: nexterp 19.0
 
