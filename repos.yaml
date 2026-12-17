@@ -136,6 +136,16 @@
         - oca 19.0
     target: nexterp 19.0
 
+./pos:
+    remotes:
+        oca: git@github.com:OCA/pos.git
+        nexterp: git@github.com:NextERP-Romania/pos.git
+    merges:
+        - oca 19.0
+        # pos_product_multi_barcode (migration, not merged yet)
+        - oca refs/pull/1579/head
+    target: nexterp 19.0
+
 ./product-attribute:
     remotes:
         oca: git@github.com:OCA/product-attribute.git
@@ -212,6 +222,14 @@
     remotes:
         oca: git@github.com:OCA/social.git
         nexterp: git@github.com:NextERP-Romania/social.git
+    merges:
+        - oca 19.0
+    target: nexterp 19.0
+
+./stock-logistics-barcode:
+    remotes:
+        oca: git@github.com:OCA/stock-logistics-barcode.git
+        nexterp: git@github.com:NextERP-Romania/stock-logistics-barcode.git
     merges:
         - oca 19.0
     target: nexterp 19.0
